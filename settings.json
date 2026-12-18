@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "24/7BOTHuman",
     "password": "Mark1234",
     "type": "offline"
   },
   "server": {
-    "ip": "ChaosBoundSmp.aternos.me",
-    "port": 51709,
+    "ip": "aternosh-j5QH.aternos.me",
+    "port": 39560,
     "version": "1.21.11",
     "try-creative": false
   },
